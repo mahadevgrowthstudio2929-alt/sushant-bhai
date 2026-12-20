@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070d20">
+
+<title>SUSHANT BHAI | Cricket Analysis</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    min-height:100svh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:15px;
+    background:
+    radial-gradient(circle at 50% 0%, #173b70 0%, transparent 42%),
+    radial-gradient(circle at 100% 100%, #142b55 0%, transparent 40%),
+    #050a17;
+    font-family:'Inter',sans-serif;
+    color:#fff;
+    overflow:hidden;
+}
+
+.card{
+    width:100%;
+    max-width:390px;
+    position:relative;
+    padding:25px 21px 17px;
+    border-radius:25px;
+    background:linear-gradient(150deg,#111d38,#080f20 65%,#101a32);
+    border:1px solid rgba(220,180,80,.55);
+    box-shadow:
+    0 0 35px rgba(27,111,255,.16),
+    0 0 30px rgba(255,190,50,.08),
+    0 20px 60px rgba(0,0,0,.6);
+    text-align:center;
+}
+
+.card:before{
+    content:"";
+    position:absolute;
+    inset:5px;
+    border:1px solid rgba(255,210,110,.12);
+    border-radius:20px;
+    pointer-events:none;
+}
+
+.top-label{
+    display:inline-block;
+    padding:6px 14px;
+    border-radius:30px;
+    font-size:9px;
+    font-weight:800;
+    letter-spacing:2px;
+    color:#f7d47b;
+    background:rgba(224,173,65,.10);
+    border:1px solid rgba(231,190,95,.3);
+    margin-bottom:15px;
+}
+
+.logo-box{
+    width:88px;
+    height:88px;
+    margin:0 auto 13px;
+    border-radius:22px;
+    background:linear-gradient(145deg,#1d3d70,#091329);
+    border:2px solid #e8bd60;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    box-shadow:0 0 25px rgba(50,130,255,.3);
+}
+
+.logo-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+h1{
+    font-family:'Orbitron',sans-serif;
+    font-size:clamp(23px,7vw,30px);
+    font-weight:900;
+    letter-spacing:1px;
+    line-height:1.25;
+    background:linear-gradient(180deg,#fff4c9,#e8bd60 55%,#b77b20);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+    text-shadow:0 3px 15px rgba(231,185,83,.12);
+}
+
+.subtitle{
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:3px;
+    color:#65aaff;
+    margin-top:8px;
+}
+
+.divider{
+    height:1px;
+    margin:19px 0;
+    background:linear-gradient(90deg,transparent,#dcb45b, #4a8eff,transparent);
+}
+
+.description{
+    font-size:12px;
+    line-height:1.6;
+    color:#aebdd7;
+    margin-bottom:16px;
+}
+
+.section-title{
+    font-family:'Orbitron',sans-serif;
+    font-size:10px;
+    letter-spacing:2px;
+    color:#f2cb76;
+    margin-bottom:12px;
+}
+
+.highlights{
+    display:grid;
+    gap:9px;
+    text-align:left;
+}
+
+.highlight{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    padding:11px 12px;
+    border-radius:11px;
+    background:linear-gradient(100deg,rgba(37,92,160,.19),rgba(255,255,255,.025));
+    border:1px solid rgba(89,145,226,.18);
+    font-size:11px;
+    font-weight:700;
+    color:#e8efff;
+}
+
+.icon{
+    width:25px;
+    height:25px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:7px;
+    background:rgba(232,189,96,.13);
+    color:#f1ca70;
+    font-size:13px;
+    flex-shrink:0;
+}
+
+.join-btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    width:100%;
+    margin-top:21px;
+    padding:16px;
+    border:1px solid #ffe4a1;
+    border-radius:12px;
+    background:linear-gradient(110deg,#b77b20,#f4d47d,#c28a2e);
+    color:#091326;
+    font-family:'Orbitron',sans-serif;
+    font-size:12px;
+    font-weight:900;
+    letter-spacing:1px;
+    cursor:pointer;
+    box-shadow:0 5px 22px rgba(226,177,72,.22);
+    transition:.25s;
+    animation:glow 2s infinite alternate;
+}
+
+.join-btn:active{
+    transform:scale(.97);
+}
+
+@keyframes glow{
+    from{
+        box-shadow:0 0 10px rgba(232,189,96,.2);
+    }
+    to{
+        box-shadow:0 0 23px rgba(232,189,96,.55);
+    }
+}
+
+.join-note{
+    font-size:9px;
+    color:#8293b2;
+    margin-top:10px;
+}
+
+.footer{
+    margin-top:20px;
+    padding-top:13px;
+    border-top:1px solid rgba(255,255,255,.08);
+    font-size:9px;
+    color:#71819d;
+    letter-spacing:.5px;
+}
+
+.footer span{
+    color:#e7bd65;
+    font-weight:800;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="top-label">
+        ✦ PREMIUM CRICKET COMMUNITY ✦
+    </div>
+
+    <div class="logo-box">
+        <img src="logo.png" alt="SUSHANT BHAI Logo">
+    </div>
+
+    <h1>SUSHANT BHAI</h1>
+
+    <div class="subtitle">
+        CRICKET ANALYSIS
+    </div>
+
+    <div class="divider"></div>
+
+    <p class="description">
+        Follow match developments with structured cricket
+        insights and dedicated analysis.
+    </p>
+
+    <div class="section-title">
+        ◈ WHAT YOU GET ◈
+    </div>
+
+    <div class="highlights">
+
+        <div class="highlight">
+            <div class="icon">🏏</div>
+            <span>Toss Analysis & Match Insights</span>
+        </div>
+
+        <div class="highlight">
+            <div class="icon">📊</div>
+            <span>Detailed Match Reports</span>
+        </div>
+
+        <div class="highlight">
+            <div class="icon">⚡</div>
+            <span>Session-wise Match Updates</span>
+        </div>
+
+        <div class="highlight">
+            <div class="icon">🎯</div>
+            <span>Pre-Match Research & Analysis</span>
+        </div>
+
+    </div>
+
+    <button class="join-btn" id="joinBtn">
+        ✦ JOIN TELEGRAM CHANNEL ✦
+    </button>
+
+    <div class="join-note">
+        Tap above to explore the community
+    </div>
+
+    <div class="footer">
+        Ads managed by <span>Mahadev Growth Studio</span>
+        <br><br>
+        @MGSAds
+    </div>
+
+</div>
+
+<script>
+
+const telegramLink =
+"https://t.me/+E_JZJQIViDZkZDg9";
+
+document.getElementById("joinBtn").addEventListener("click",function(){
+
+    window.open(telegramLink,"_blank","noopener,noreferrer");
+
+});
+
+</script>
+
+</body>
+</html>
